@@ -37,9 +37,15 @@ echo $niveau;
 
 
     <form action="../traitement/page_accueil.php" method="post" name="matiere">
-        <select name="choix_matiere" id="">
-            <option value="physique">Physique</option>
-            <option value="math">Mathématique</option>
+        <select name="choix_matiere" onchange="window.location.href = this.value">
+            <?php
+                echo "<option value='/School_Science/cours_physique/pages_accueil_physique/$niveau.php'>Physique</option>";
+            ?>
+            <?php
+                echo "<option value='/School_Science/cours_math/pages_accueil_math/$niveau.php'>Mathématique</option>";
+            ?>
+            <!-- <option value="physique">Physique</option>
+            <option value="math">Mathématique</option> -->
         </select>
     </form>
 </div>
