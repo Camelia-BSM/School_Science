@@ -39,3 +39,8 @@ La maquette du projet a été publiée sur linkedin. La page d'accueil est en co
 Sam 3 oct 2026 : Premier commit, première squelette du site web sans css aboutit
 Sam 17 oct 2026 : Les couleurs de la page d'accueil sont presque prêtes. La prochaine mise à jour est de rendre la page responsive (design adaptable à tous les formats d'écrans)
 Mardi 20 oc 2026 : Les couleurs de la page d'accueil sont prêtes. Le design a été revu de telles sortes à rendre le design responsive. La création des nouvelles pages autre que l'accueil sont en cours.
+
+Images : 
+
+<img width="1478" height="856" alt="Capture d’écran 2026-11-23 à 19 05 01" src="https://github.com/user-attachments/assets/26638c54-4e81-415e-86ec-cf4b8e37bd06" />
+<img width="1155" height="696" alt="Capture d’écran 2026-11-23 à 19 04 01" src="https://github.com/user-attachments/assets/75103610-d4d4-4207-b0fa-6681657f01f4" />
