@@ -5,48 +5,114 @@ $matiere = $_SESSION["matiere"] ;
 $niveau = $_SESSION["niveau"];
 echo $matiere;
 echo $niveau;
+
+function affichage_niveau() {
+    if($_SESSION["niveau"] == 'terminal') {
+        echo '<option value="terminal">Terminal</option>';
+        echo '<option value="premiere">Premiere</option>';
+        echo '<option value="seconde">Seconde</option>';
+        echo '<option value="3eme">3eme</option>';
+        echo '<option value="4eme">4eme</option>';
+        echo '<option value="5eme">5eme</option>';
+        echo '<option value="6eme">6eme</option>';
+    }
+    
+    if($_SESSION["niveau"] == 'premiere') {
+        echo '<option value="premiere">Premiere</option>';
+        echo '<option value="terminal">Terminal</option>';
+        echo '<option value="seconde">Seconde</option>';
+        echo '<option value="3eme">3eme</option>';
+        echo '<option value="4eme">4eme</option>';
+        echo '<option value="5eme">5eme</option>';
+        echo '<option value="6eme">6eme</option>';
+    }
+
+    if($_SESSION["niveau"] == 'seconde') {
+        echo '<option value="seconde">Seconde</option>';
+        echo '<option value="premiere">Premiere</option>';
+        echo '<option value="terminal">Terminal</option>';
+        echo '<option value="3eme">3eme</option>';
+        echo '<option value="4eme">4eme</option>';
+        echo '<option value="5eme">5eme</option>';
+        echo '<option value="6eme">6eme</option>';
+    }
+
+    if($_SESSION["niveau"] == '3eme') {
+        echo '<option value="3eme">3eme</option>';
+        echo '<option value="4eme">4eme</option>';
+        echo '<option value="5eme">5eme</option>';
+        echo '<option value="6eme">6eme</option>';
+        echo '<option value="seconde">Seconde</option>';
+        echo '<option value="premiere">Premiere</option>';
+        echo '<option value="terminal">Terminal</option>';
+    }
+
+    if($_SESSION["niveau"] == '4eme') {
+        echo '<option value="4eme">4eme</option>';
+        echo '<option value="3eme">3eme</option>';
+        echo '<option value="5eme">5eme</option>';
+        echo '<option value="6eme">6eme</option>';
+        echo '<option value="seconde">Seconde</option>';
+        echo '<option value="premiere">Premiere</option>';
+        echo '<option value="terminal">Terminal</option>';
+    }
+
+    if($_SESSION["niveau"] == '5eme') {
+        echo '<option value="5eme">5eme</option>';
+        echo '<option value="6eme">6eme</option>';
+        echo '<option value="4eme">4eme</option>';
+        echo '<option value="3eme">3eme</option>';
+        echo '<option value="seconde">Seconde</option>';
+        echo '<option value="premiere">Premiere</option>';
+        echo '<option value="terminal">Terminal</option>';
+    }
+
+    if($_SESSION["niveau"] == '6eme') {
+        echo '<option value="6eme">6eme</option>';
+        echo '<option value="5eme">5eme</option>';
+        echo '<option value="4eme">4eme</option>';
+        echo '<option value="3eme">3eme</option>';
+        echo '<option value="seconde">Seconde</option>';
+        echo '<option value="premiere">Premiere</option>';
+        echo '<option value="terminal">Terminal</option>';
+    }
+
+}
+
+function affichage_matiere() {
+    if($_SESSION["matiere"] == 'math') {
+        echo'<option value="math">Mathématique</option>';
+        echo'<option value="physique">Physique</option>';
+    }
+
+    if($_SESSION["matiere"] == 'physique') {
+        echo'<option value="physique">Physique</option>';
+        echo'<option value="math">Mathématique</option>';
+    }
+}
+
 ?>
 
-
 <div class="bandeau">
-    <form action="../traitement/page_accueil.php" method="post" name="niveau">
-        <select name="choix_niveau" onchange="window.location.href = this.value">
+    <form action="/School_Science/traitement/page_accueil.php" method="post" name="niveau">
+        <select name="choix_niveau" id="niveau" onchange="this.form.submit()">
             <?php
-                echo "<option value='/School_Science/cours_$matiere/pages_accueil_$matiere/terminal.php'>Terminal</option>";
-            ?>
-            <?php
-                echo "<option value='/School_Science/cours_$matiere/pages_accueil_$matiere/premiere.php'>Premiere</option>"
-            ?>
-            <?php
-                echo "<option value='/School_Science/cours_$matiere/pages_accueil_$matiere/seconde.php'>Seconde</option>"
-            ?>
-            <?php
-                echo "<option value='/School_Science/cours_$matiere/pages_accueil_$matiere/3eme.php'>3eme</option>"
-            ?>
-            <?php
-                echo "<option value='/School_Science/cours_$matiere/pages_accueil_$matiere/4eme.php'>4eme</option>"
-            ?>
-            <?php
-                echo "<option value='/School_Science/cours_$matiere/pages_accueil_$matiere/5eme.php'>5eme</option>"
-            ?>
-            <?php
-                echo "<option value='/School_Science/cours_$matiere/pages_accueil_$matiere/6eme.php'>6eme</option>"
+            affichage_niveau()
             ?>
         </select>
     </form>
 
 
-    <form action="../traitement/page_accueil.php" method="post" name="matiere">
-        <select name="choix_matiere" onchange="window.location.href = this.value">
+    <form action="/School_Science/traitement/page_accueil.php" method="post" name="matiere">
+        <select name="choix_matiere" id="matiere" onchange="this.form.submit()">
             <?php
-                echo "<option value='/School_Science/cours_physique/pages_accueil_physique/$niveau.php'>Physique</option>";
+            affichage_matiere()
             ?>
-            <?php
-                echo "<option value='/School_Science/cours_math/pages_accueil_math/$niveau.php'>Mathématique</option>";
-            ?>
-            <!-- <option value="physique">Physique</option>
-            <option value="math">Mathématique</option> -->
         </select>
     </form>
 </div>
+
+
+
+
 
