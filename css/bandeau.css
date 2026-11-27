@@ -1,0 +1,16 @@
+.bandeau {
+    display: flex;
+    justify-content: center;
+    column-gap: 20%;
+    background-color: red;
+}
+
+select {
+    background-color: red;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
