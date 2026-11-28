@@ -3,8 +3,8 @@ session_start();
 
 $matiere = $_SESSION["matiere"] ;
 $niveau = $_SESSION["niveau"];
-echo $matiere;
-echo $niveau;
+// echo $matiere;
+// echo $niveau;
 
 function affichage_niveau() {
     if($_SESSION["niveau"] == 'terminal') {
@@ -94,22 +94,34 @@ function affichage_matiere() {
 ?>
 
 <div class="bandeau">
-    <form action="/School_Science/traitement/page_accueil.php" method="post" name="niveau">
+    <div class="niveau" >
+         
+        <form action="/School_Science/traitement/page_accueil.php" method="post" name="niveau">
         <select name="choix_niveau" id="niveau" onchange="this.form.submit()">
             <?php
             affichage_niveau()
             ?>
         </select>
-    </form>
+        
+        </form>
+    
+    </div>
+    
 
-
-    <form action="/School_Science/traitement/page_accueil.php" method="post" name="matiere">
+    <div class="matiere">
+         
+        <form action="/School_Science/traitement/page_accueil.php" method="post" name="matiere">
         <select name="choix_matiere" id="matiere" onchange="this.form.submit()">
             <?php
             affichage_matiere()
             ?>
+            
         </select>
-    </form>
+    
+        </form>
+   
+    </div>
+    <!-- <script src="../../javascript/bandeau.js"></script> -->
 </div>
 
 

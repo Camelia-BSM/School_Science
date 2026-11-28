@@ -1,16 +1,93 @@
+html, body {
+    width: 100%;
+    height: 100%;
+}
+.section {
+    height: 100%;
+}
+
 .bandeau {
     display: flex;
     justify-content: center;
     column-gap: 20%;
-    background-color: red;
+    margin-top: 5%;
 }
 
 select {
-    background-color: red;
+    /* background-color: red; */
     background: transparent;
-    border: none;
-    outline: none;
     color: white;
-    font-size: 16px;
-    cursor: pointer;
+    border: none;
+} 
+
+.matiere {
+    background-color: black;
+    border: solid 1px;
+    border-color: #50B84A;
+    border-radius: 50px;
+    padding: 3%;
+    padding-left: 8%;
+    padding-right: 8%;
+    width: 20%;
+    position: relative;
+    display: flex;
+    flex-direction: row;
+}
+
+
+p {
+    margin: 0;
+    padding: 0;
+    
+}
+
+.niveau {
+    background-color: black;
+    border: solid 1px;
+    border-color: #50B84A;
+    border-radius: 50px;
+    padding: 3%;
+    padding-left: 8%;
+    padding-right: 8%;
+    width: 20%;
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    
+}
+
+.niveau form {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    /* border: solid; */
+    /* border-color: red; */
+}
+
+
+.matiere form {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    /* border: solid; */
+    /* border-color: red; */
+}
+
+select {
+    width: 100%;
+    appearance: none;
+    text-align: center;
+    font-family: "Mukta Malar", sans-serif;
+    font-weight: 800;
+    font-style: normal;
+    font-size: 45px;
+}
+
+option {
+    font-size: 5px;
+}
+
+.niveau p {
+    left: 0;
+    margin-right: -10%;
 }
